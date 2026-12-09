@@ -1,0 +1,9 @@
+.git
+.github
+.opencode
+.idea
+bin
+dist
+coverage.out
+*.test
+*.exe

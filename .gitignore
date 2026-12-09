@@ -2,3 +2,9 @@
 .idea
 
 ./mocks
+
+bin/
+dist/
+coverage.out
+*.test
+lightrail.exe
